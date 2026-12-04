@@ -1,6 +1,6 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "firith/converse-google-chat",
+    "name": "firith/laravel-converse-google-chat",
     "description": "Google Chat driver for Laravel Converse.",
     "keywords": [
         "laravel",
@@ -10,7 +10,7 @@
         "google-chat",
         "google-workspace"
     ],
-    "homepage": "https://github.com/firith/converse-google-chat",
+    "homepage": "https://github.com/firith/laravel-converse-google-chat",
     "license": "MIT",
     "authors": [
         {
